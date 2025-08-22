@@ -1,0 +1,83 @@
+﻿##########################
+# .NET Core
+##########################
+
+# Compilados binarios
+bin/
+obj/
+out/
+
+# Archivos de publicación
+publish/
+*.publish.xml
+
+# Archivos temporales
+*.tmp
+*.log
+*.vspscc
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuración local
+.vscode/
+.idea/
+*.sln.ide
+*.csproj.user
+*.csproj.nuget.g.props
+*.csproj.nuget.g.targets
+
+# Archivos de paquete NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Archivos de lock generados por dotnet
+packages/
+.nuget/
+*.lock.json
+
+# Configuración del entorno
+.env
+*.env
+*.secrets.json
+secrets.json
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Archivos de cobertura
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.code-coverage
+
+# Archivos de migraciones generados por EF Core (si deseas ignorarlos)
+# Migrations/
+
+# Otros IDEs
+*.dbmdl
+*.jfm
+
+# Archivos del sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos de sistema macOS/Linux
+.DS_Store
+*.swp
+*.swo
+
+# Archivos de logs
+logs/
+*.log

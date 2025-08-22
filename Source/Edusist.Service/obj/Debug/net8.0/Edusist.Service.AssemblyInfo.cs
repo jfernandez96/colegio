@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Edusist.Service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+735de098e6325ac9da40085bc718025d88658abe")]
 [assembly: System.Reflection.AssemblyProductAttribute("Edusist.Service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Edusist.Service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
