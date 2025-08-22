@@ -1,0 +1,17 @@
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\bin\Debug\net8.0\Edusist.Infrastructure.deps.json
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\bin\Debug\net8.0\Edusist.Infrastructure.runtimeconfig.json
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\bin\Debug\net8.0\Edusist.Infrastructure.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\bin\Debug\net8.0\Edusist.Infrastructure.pdb
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\bin\Debug\net8.0\Edusist.Core.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\bin\Debug\net8.0\Edusist.Core.pdb
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.csproj.AssemblyReference.cache
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.AssemblyInfoInputs.cache
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.AssemblyInfo.cs
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist..4180BE89.Up2Date
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\refint\Edusist.Infrastructure.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.pdb
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\Edusist.Infrastructure.genruntimeconfig.cache
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Infrastructure\obj\Debug\net8.0\ref\Edusist.Infrastructure.dll

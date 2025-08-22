@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Edusist.Api.Controllers.AsistenciaController",
+    "Method": "Registrar",
+    "RelativePath": "api/Asistencia/registrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Edusist.Core.Entities.Request.AsistenciaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

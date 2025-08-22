@@ -1,0 +1,11 @@
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\bin\Debug\net8.0\Edusist.Core.deps.json
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\bin\Debug\net8.0\Edusist.Core.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\bin\Debug\net8.0\Edusist.Core.pdb
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\Edusist.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\Edusist.Core.AssemblyInfoInputs.cache
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\Edusist.Core.AssemblyInfo.cs
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\Edusist.Core.csproj.CoreCompileInputs.cache
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\Edusist.Core.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\refint\Edusist.Core.dll
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\Edusist.Core.pdb
+C:\Jhonatan\fuentes\Edusist\Source\Edusist.Core\obj\Debug\net8.0\ref\Edusist.Core.dll
