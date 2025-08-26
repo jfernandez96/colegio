@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rDs7uLfCvJ4=",
+  "dgSpecHash": "2zApfF7tH58=",
   "success": true,
-  "projectFilePath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Service\\Edusist.Service.csproj",
+  "projectFilePath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Service\\Edusist.Service.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\PE01026884\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\PE01026884\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

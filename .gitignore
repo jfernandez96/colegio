@@ -1,83 +1,49 @@
-﻿##########################
-# .NET Core
-##########################
+﻿# ==========================
+#   .NET Core 8 / Visual Studio
+# ==========================
 
-# Compilados binarios
-bin/
-obj/
-out/
-
-# Archivos de publicación
-publish/
-*.publish.xml
-
-# Archivos temporales
-*.tmp
-*.log
-*.vspscc
-*.user
+# Configuración de Visual Studio
+.vs/
 *.suo
+*.user
 *.userosscache
 *.sln.docstates
 
-# Configuración local
-.vscode/
-.idea/
-*.sln.ide
-*.csproj.user
-*.csproj.nuget.g.props
-*.csproj.nuget.g.targets
+# Carpetas de compilación dentro de Source
+Source/**/bin/
+Source/**/obj/
 
-# Archivos de paquete NuGet
-*.nupkg
-*.snupkg
-project.lock.json
-project.fragment.lock.json
+# Archivos de build temporales
+[Bb]uild/
+[Bb]uildOutput/
 artifacts/
 
-# Archivos de lock generados por dotnet
+# Archivos generados de compilación
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.tmp
+*.bak
+*.dbmdl
+
+# Archivos de base de datos locales
+*.db
+*.opendb
+
+# Publicaciones
+publish/
+dist/
+
+# NuGet
+*.nupkg
+*.snupkg
 packages/
 .nuget/
-*.lock.json
 
-# Configuración del entorno
-.env
-*.env
-*.secrets.json
-secrets.json
-
-# Visual Studio
-.vs/
-
-# Rider
+# JetBrains Rider
 .idea/
-*.sln.iml
 
-# Archivos de cobertura
-TestResults/
-coverage/
-*.coverage
-*.coveragexml
-*.code-coverage
-
-# Archivos de migraciones generados por EF Core (si deseas ignorarlos)
-# Migrations/
-
-# Otros IDEs
-*.dbmdl
-*.jfm
-
-# Archivos del sistema
-Thumbs.db
-ehthumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-
-# Archivos de sistema macOS/Linux
-.DS_Store
+# Otros temporales
 *.swp
-*.swo
-
-# Archivos de logs
-logs/
-*.log

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Edusist.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+735de098e6325ac9da40085bc718025d88658abe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ce40eea4d7204c98267b5987d21dae9f9adfa60")]
 [assembly: System.Reflection.AssemblyProductAttribute("Edusist.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Edusist.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

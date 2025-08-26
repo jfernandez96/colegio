@@ -27,16 +27,15 @@ namespace Edusist.Service
                                                         orderBy: q => q.OrderByDescending(p => p.id));
                 if (alumno == null || alumno.Count() == 0)
                 {
-                    response.message = "Asistencia fallida";
                     response.success = false;
                     response.message = "Este alumno no está en nuestros registros, ¿quieres intentar de nuevo?";
                     return response;
                 }
 
-                validarResponse = await _unitOfWork.asistenciaRepository.ValidarTurno(1, request.Datehour);
+                validarResponse = await _unitOfWork.asistenciaRepository.ValidarTurno(alumno.FirstOrDefault().id, request.Datehour);
                 if (string.IsNullOrWhiteSpace(validarResponse.mensaje) && !string.IsNullOrWhiteSpace(validarResponse.turno))
                 {
-                    asistencia.alumno_id = 1;
+                    asistencia.alumno_id = alumno.FirstOrDefault().id;
                     asistencia.fecha = request.Datehour;
                     asistencia.hora_ingreso = validarResponse.turno.ToUpper() == "INGRESO" ? request.Datehour : (DateTime?)null;
                     asistencia.hora_salida = validarResponse.turno.ToUpper() == "SALIDA" ? request.Datehour : (DateTime?)null;

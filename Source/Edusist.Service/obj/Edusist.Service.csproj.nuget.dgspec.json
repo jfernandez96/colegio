@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Service\\Edusist.Service.csproj": {}
+    "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Service\\Edusist.Service.csproj": {}
   },
   "projects": {
-    "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj": {
+    "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj",
+        "projectUniqueName": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj",
         "projectName": "Edusist.Core",
-        "projectPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj",
+        "projectPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj",
         "packagesPath": "C:\\Users\\PE01026884\\.nuget\\packages\\",
-        "outputPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\obj\\",
+        "outputPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
@@ -68,18 +68,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj": {
+    "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj",
         "projectName": "Edusist.Infrastructure",
-        "projectPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj",
+        "projectPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\PE01026884\\.nuget\\packages\\",
-        "outputPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Infrastructure\\obj\\",
+        "outputPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
@@ -103,8 +103,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj": {
-                "projectPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj"
+              "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj": {
+                "projectPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj"
               }
             }
           }
@@ -156,18 +156,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Service\\Edusist.Service.csproj": {
+    "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Service\\Edusist.Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Service\\Edusist.Service.csproj",
+        "projectUniqueName": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Service\\Edusist.Service.csproj",
         "projectName": "Edusist.Service",
-        "projectPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Service\\Edusist.Service.csproj",
+        "projectPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Service\\Edusist.Service.csproj",
         "packagesPath": "C:\\Users\\PE01026884\\.nuget\\packages\\",
-        "outputPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Service\\obj\\",
+        "outputPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Service\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
@@ -191,11 +191,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj": {
-                "projectPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Core\\Edusist.Core.csproj"
+              "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj": {
+                "projectPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Core\\Edusist.Core.csproj"
               },
-              "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj": {
-                "projectPath": "C:\\Jhonatan\\fuentes\\Edusist\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj"
+              "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj": {
+                "projectPath": "C:\\Jhonatan\\jfernandez96\\colegio\\Source\\Edusist.Infrastructure\\Edusist.Infrastructure.csproj"
               }
             }
           }
@@ -231,7 +231,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
