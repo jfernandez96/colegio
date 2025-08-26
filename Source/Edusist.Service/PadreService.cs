@@ -1,4 +1,5 @@
 ﻿using Edusist.Core.Entities;
+using Edusist.Core.Entities.Response;
 using Edusist.Core.Interfaces;
 using Edusist.Core.Interfaces.Services;
 using System;
@@ -16,14 +17,30 @@ namespace Edusist.Service
         {
             _unitOfWork = unitOfWork;
         }
-        public Task<Padre> Create(Padre participante)
+
+        public async Task<JsonResponse> Create(Padre request)
         {
-            throw new NotImplementedException();
+            JsonResponse response = new JsonResponse { success = true };
+            try
+            {
+                await _unitOfWork.padreRepository.AddAsync(request);
+                await _unitOfWork.CommitAsync();
+            }
+            catch (Exception ex)
+            {
+                response.success = false;
+                response.message = ex.Message;
+            }
+            return response;
         }
 
-        public Task Detele(int id)
+        public async Task Detele(int id)
         {
-            throw new NotImplementedException();
+            Padre padre = new Padre();
+            padre.id = id;
+            padre.estado = 0;
+            await _unitOfWork.padreRepository.DeleteLogic(padre);
+            await _unitOfWork.CommitAsync();
         }
 
         public Task<IEnumerable<Padre>> GetAll()
@@ -31,9 +48,12 @@ namespace Edusist.Service
             throw new NotImplementedException();
         }
 
-        public Task<IEnumerable<Padre>> GetAsync(Padre request)
+        public async Task<IEnumerable<Padre>> GetAsync(Padre request)
         {
-            throw new NotImplementedException();
+            var padres = await _unitOfWork.padreRepository.GetAsync(
+                                                                              filter: p => p.estado == request.estado && (string.IsNullOrWhiteSpace(request.dni) || p.dni.Contains(request.dni)),
+                                                                              orderBy: q => q.OrderByDescending(p => p.id));
+            return padres;
         }
 
         public Task<Padre> GetById(int id)
@@ -41,9 +61,20 @@ namespace Edusist.Service
             throw new NotImplementedException();
         }
 
-        public Task<Padre> Update(Padre participante)
+        public async Task<JsonResponse> Update(Padre request)
         {
-            throw new NotImplementedException();
+            JsonResponse response = new JsonResponse { success = true };
+            try
+            {
+                await _unitOfWork.padreRepository.Update(request);
+                await _unitOfWork.CommitAsync();
+            }
+            catch (Exception ex)
+            {
+                response.success = false;
+                response.message = ex.Message;
+            }
+            return response;
         }
     }
 }

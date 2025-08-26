@@ -1,11 +1,7 @@
 ﻿using Edusist.Core.Entities;
+using Edusist.Core.Entities.Response;
 using Edusist.Core.Interfaces;
 using Edusist.Core.Interfaces.Services;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Edusist.Service
 {
@@ -16,34 +12,65 @@ namespace Edusist.Service
         {
             _unitOfWork = unitOfWork;
         }
-        public Task<Padre> Create(Padre participante)
+
+        public async Task<JsonResponse> Create(Alumno request)
+        {
+            JsonResponse response = new JsonResponse { success = true };
+            try
+            {
+                await _unitOfWork.alumnoRepository.AddAsync(request);
+                await _unitOfWork.CommitAsync();
+            }
+            catch (Exception ex)
+            {
+                response.success = false;
+                response.message = ex.Message;
+            }
+            return response;
+
+        }
+
+        public async Task Detele(int id)
+        {
+            Alumno alumno = new Alumno();
+            alumno.id = id;
+            alumno.estado = 0;
+            await _unitOfWork.alumnoRepository.DeleteLogic(alumno);
+            await _unitOfWork.CommitAsync();
+        }
+
+        public Task<IEnumerable<Alumno>> GetAll()
         {
             throw new NotImplementedException();
         }
 
-        public Task Detele(int id)
+        public async Task<IEnumerable<Alumno>> GetAsync(Alumno request)
+        {
+            var alumnos = await _unitOfWork.alumnoRepository.GetAsync(
+                                                                        filter: p => p.estado == request.estado && (string.IsNullOrWhiteSpace(request.codigo) || p.codigo.Contains(request.codigo)),
+                                                                        orderBy: q => q.OrderByDescending(p => p.id));
+            return alumnos;
+        }
+
+        public Task<Alumno> GetById(int id)
         {
             throw new NotImplementedException();
         }
 
-        public Task<IEnumerable<Padre>> GetAll()
+        public async Task<JsonResponse> Update(Alumno request)
         {
-            throw new NotImplementedException();
-        }
-
-        public Task<IEnumerable<Padre>> GetAsync(Padre request)
-        {
-            throw new NotImplementedException();
-        }
-
-        public Task<Padre> GetById(int id)
-        {
-            throw new NotImplementedException();
-        }
-
-        public Task<Padre> Update(Padre participante)
-        {
-            throw new NotImplementedException();
+            JsonResponse response = new JsonResponse { success = true };
+            try
+            {
+                await _unitOfWork.alumnoRepository.Update(request);
+                await _unitOfWork.CommitAsync();
+            }
+            catch (Exception ex)
+            {
+                response.success = false;
+                response.message = ex.Message;
+            }
+            return response;
         }
     }
 }

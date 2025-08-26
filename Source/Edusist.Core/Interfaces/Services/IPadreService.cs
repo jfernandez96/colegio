@@ -1,4 +1,5 @@
 ﻿using Edusist.Core.Entities;
+using Edusist.Core.Entities.Response;
 
 namespace Edusist.Core.Interfaces.Services
 {
@@ -7,8 +8,8 @@ namespace Edusist.Core.Interfaces.Services
         Task<Padre> GetById(int id);
         Task<IEnumerable<Padre>> GetAll();
         Task<IEnumerable<Padre>> GetAsync(Padre request);
-        Task<Padre> Create(Padre participante);
-        Task<Padre> Update(Padre participante);
+        Task<JsonResponse> Create(Padre request);
+        Task<JsonResponse> Update(Padre request);
         Task Detele(int id);
     }
 }
